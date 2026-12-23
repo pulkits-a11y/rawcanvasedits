@@ -1,6 +1,8 @@
-Everyone knows the PayPal Mafia, the Palantir Mafia. But this is the most powerful mafia in Silicon Valley, and it was started by a group of traitors.
+Everyone knows about the PayPal Mafia, even the Palantir Mafia. But this,
+[pause]
+this is the most powerful mafia in Silicon Valley, and it was started by a group of traitors.
 
-Eight nerds who betrayed a Nobel Prize winner ended up behind some of the biggest companies in the world. Intel. AMD. Apple. Even PayPal.
+They were eight nerds who betrayed their boss who was a Nobel Prize winner and ended up behind some of the biggest companies in the world. Intel. AMD. Apple. Even PayPal.
 
 In 1957 they worked for William Shockley, A Nobel Prize winner and the man who helped invent the transistor, the tiny switch that's inside literally every computer on Earth.
 
