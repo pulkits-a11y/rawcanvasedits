@@ -1,12 +1,25 @@
-L01: Everyone knows the PayPal mafia, the Palantir mafia, but this one started with eight people walking out on a Nobel Prize winner.
-L02: In 1957 they worked for William Shockley, one of the men who invented the transistor, the tiny switch inside every computer on Earth.
-L03: And Shockley was a genuine nightmare of a boss.
-L04: When a secretary accidentally cut her finger at work, Shockley decided it was a plot against him and ordered lie detector tests for everyone.
-L05: And everyone finally got fed up.
-L06: So all eight quit on the same day, and Shockley called them the Traitorous Eight.
-L07: They'd approached 35 companies, and they all refused to fund them.
-L08: But then a company called Fairchild Camera decided to give them 1.4 million dollars.
-L09: That became Fairchild Semiconductor, and soon people were leaving to start their own companies.
-L10: Two of the eight started Intel, another group started AMD, and the guy who ran sales started Sequoia.
-L11: By 2014, 92 public companies worth about 2.1 trillion dollars traced back to Fairchild.
-L12: Palantir traces back to it too, and PayPal was backed by Sequoia, so both of those mafias lead back to this one.
+Everyone knows the PayPal Mafia, the Palantir Mafia. But this is the most powerful mafia in Silicon Valley, and it was started by a group of traitors.
+
+Eight nerds who betrayed a Nobel Prize winner ended up behind some of the biggest companies in the world. Intel. AMD. Apple. Even PayPal.
+
+In 1957 they worked for William Shockley, A Nobel Prize winner and the man who helped invent the transistor, the tiny switch that's inside literally every computer on Earth.
+
+And Shockley? He was a genuine NIGHTMARE of a boss.
+
+When a secretary accidentally cut her finger at work, Shockley decided it was a plot against him and literally ordered lie detector tests for everyone.
+
+And everyone finally got fed up.
+
+So all eight quit on the same day, and Shockley called them the Traitorous Eight.
+
+They'd approached literally 35 different companies, but they all refused to fund them.
+
+But then a company called Fairchild Camera decided to give them 1.4 million dollars.
+
+That became Fairchild Semiconductor, and soon they left to start companies of their own too.
+
+Two of the eight started Intel, another group? They started AMD, and the guy who ran sales started Sequoia Capital.
+
+By 2014, 92 public companies worth about 2.1 trillion dollars traced back to Fairchild.
+
+Palantir traces back to it too, and the PayPal mafia everyone knows about? Well it was backed by Sequoia, so both of those mafias lead right back to this one.
