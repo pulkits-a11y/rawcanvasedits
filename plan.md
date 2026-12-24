@@ -43,6 +43,7 @@ You are building one editable Tesseract project (.tsrct) from this doc and the f
 - **Canvas:** 1920 × 1080, 25 fps, frames 0 to 2199. Coordinates run from the top left, in px. Text positions are the centre of the text unless they say “left edge”.
 - **Footage:** always fills its frame, cropped, never stretched and never with black bars. Most of the archive film is 4:3, so scale it to the full width and crop top and bottom. Keep faces in the crop.
 - **Watermarks:** crop out the Pathé logo (top right on B04, B14 and B71) and the AP logo (top right on B49). If a crop can’t hide it, use the backup.
+- **Low resolution:** most archive films only exist at 640 × 480, and B15 and B21 at 320 × 240. Don’t sharpen them. The grain and scan lines cover it. The Fairchild factory film (B08, B17, B19, B20, B55, B57, B73, B74) is a sharp 2048 × 1536 scan, so use it for the closest crops.
 - **Safe zone:** all text inside x 96 to 1824, y 60 to 1020.
 - **Smallest text:** 76 px for captions. Nothing smaller appears.
 - **Logo:** `assets/logo.png` (white), x 56, y 48, 60 px tall, on every frame, above everything, never animated. On the white split cards the top left is always covered by the picture, so white stays readable. No text inside x 40 to 160, y 36 to 124.
@@ -163,9 +164,9 @@ Transitions sit across the cut. They don’t change any frame range below.
 | 8 | 132–148 (17 f) | B06 from 0.00 s · Silicon Valley from the air, 1960s | Video | Warped screen | Picture on a bowed screen 1520 × 860 at 960, 540 on black. Scale 92 to 100%, blur 12 to 0 px, `out-expo`, 8 f, then 1.5% push, `sine` |
 | 9 | 149–164 (16 f) | B71 from 0.00 s · Packed 1951 crime hearing, wide shot | Video | Red duotone | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 10 | 165–186 (22 f) | B72 from 0.00 s · Silicon Valley rooftops, 1960s, for the loop back to the hook | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
-| 11 | 187–191 (5 f) | B85 from 0.00 s · Man waiting in the shadows | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 11 | 187–191 (5 f) | B35 from 0.00 s · Two men alone in a dark room | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 | 12 | 192–209 (18 f) | B25 from 0.00 s · Three men staring each other down | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
-| 13 | 210–221 (12 f) | B34 from 0.00 s · Two men corner a third | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
+| 13 | 210–221 (12 f) | B34 from 0.00 s · Two men closing in on a third | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 14 | 222–233 (12 f) | B51 from 0.00 s · Two men turn to look back, dark room | Video | Warped screen | Picture on a bowed screen 1520 × 860 at 960, 540 on black. Scale 92 to 100%, blur 12 to 0 px, `out-expo`, 8 f, then 1.5% push, `sine` |
 
 **Text**
@@ -213,13 +214,13 @@ Transitions sit across the cut. They don’t change any frame range below.
 | --- | --- | --- | --- | --- | --- |
 | 1 | 234–240 (7 f) | B08 from 0.00 s · Engineers in a Fairchild lab, colour film | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 2 | 241–258 (18 f) | B07 · The eight founders at Fairchild, 1960 | Still | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
-| 3 | 259–272 (14 f) | B52 from 0.00 s · Man on his feet, refusing his boss | Video | Red duotone | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
-| 4 | 273–290 (18 f) | B23 from 0.00 s · Furious boss behind his desk, 1954 drama | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 3 | 259–272 (14 f) | B52 from 0.00 s · Young man in front of his boss’s desk | Video | Red duotone | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 4 | 273–290 (18 f) | B23 from 0.00 s · Stern boss behind his desk, 1954 drama | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 5 | 291–313 (23 f) | B14 from 0.00 s · Nobel Prize ceremony, 1950 | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 6 | 314–328 (15 f) | B09 · Staff toasting Shockley's Nobel Prize, 1956 | Still | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 7 | 329–345 (17 f) | B55 from 0.00 s · Fairchild assembly line, colour | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 | 8 | 346–370 (25 f) | B68 from 0.00 s · Nasdaq tower in Times Square, 2015 | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
-| 9 | 371–385 (15 f) | B64 from 0.00 s · Stock exchange trading floor, warm light | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
+| 9 | 371–385 (15 f) | B64 from 0.30 s · Stock exchange trading floor, warm light | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 10 | 386–397 (12 f) | B10 · Intel 4004 chip, close up | Still | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
 | 11 | 398–414 (17 f) | B11 from 0.00 s · Jerry Sanders, AMD's first president, on stage | Video | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
 | 12 | 415–423 (9 f) | B12 from 0.00 s · Young Steve Jobs on stage, 1984 | Video | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
@@ -300,7 +301,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | 635–652 | computer on | Caption | centre 960, 540 | snap on, 1 f | replaced by the next words |
 | 653–662 | Earth. | Caption | centre 960, 540 | snap on, 1 f | replaced by the next words |
 
-**Build notes:** 1957 sits over the film, not on a red card, like the “02” at 0:47 in the reference. Type, looks and transitions are built with `tesseract-motion`, timed per `animation-principles`.
+**Build notes:** Crop the bottom of B15 to hide the “1951” printed on it. 1957 sits over the film, not on a red card, like the “02” at 0:47 in the reference. Type, looks and transitions are built with `tesseract-motion`, timed per `animation-principles`.
 
 **Into Scene 4:** Hard cut.
 
@@ -321,7 +322,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | 1 | 663–669 (7 f) | B19 from 0.00 s · Man in a suit lecturing young engineers at a blackboard | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 2 | 670–690 (21 f) | B20 from 1.20 s · Wide shot down a busy Fairchild lab | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 3 | 691–701 (11 f) | B08 from 0.52 s · Engineers in a Fairchild lab, colour film | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
-| 4 | 702–713 (12 f) | B21 from 0.00 s · Two scientists arguing over a blackboard | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 4 | 702–713 (12 f) | B21 from 0.00 s · Two scientists at a blackboard | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 
 **Text**
 
@@ -352,7 +353,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | --- | --- | --- | --- | --- | --- |
 | 1 | 714–729 (16 f) | B22 from 0.00 s · Shockley on TV, black and white, hand to his ear | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 2 | 730–739 (10 f) | B24 from 0.00 s · Boss barking from a leather armchair | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
-| 3 | 740–750 (11 f) | B23 from 0.96 s · Furious boss behind his desk, 1954 drama | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 3 | 740–750 (11 f) | B23 from 0.96 s · Stern boss behind his desk, 1954 drama | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 | 4 | 751–773 (23 f) | B22 from 0.88 s · Shockley on TV, black and white, hand to his ear | Video | Red duotone | Crop in 170% on the key detail, then scale 100 to 104%, `sine`, whole shot |
 | 5 | 774–783 (10 f) | B88 from 0.00 s · Man jabbing his finger | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 
@@ -386,13 +387,13 @@ Transitions sit across the cut. They don’t change any frame range below.
 | --- | --- | --- | --- | --- | --- |
 | 1 | 784–798 (15 f) | B27 · Shockley in front of his equations | Still | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 2 | 799–821 (23 f) | B74 from 0.00 s · Rows of workers in white caps | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
-| 3 | 822–846 (25 f) | B26 from 0.00 s · Two men face to face, about to fight | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 3 | 822–846 (25 f) | B26 from 0.00 s · Two men face to face | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 4 | 847–850 (4 f) | B78 from 0.00 s · Man alone at a desk at night | Video | Pixel tint | Fill frame. scale 105 to 101%, `sine`, whole shot |
-| 5 | 851–869 (19 f) | B85 from 0.44 s · Man waiting in the shadows | Video | Pixel tint | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
+| 5 | 851–869 (19 f) | B85 from 0.00 s · Man in the shadows, then reaching for his coat | Video | Pixel tint | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 6 | 870–888 (19 f) | B88 from 0.64 s · Man jabbing his finger | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 | 7 | 889–895 (7 f) | B28 from 0.00 s · Extreme close up of a mouth talking | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 8 | 896–909 (14 f) | B22 from 2.04 s · Shockley on TV, black and white, hand to his ear | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
-| 9 | 910–917 (8 f) | B21 from 0.72 s · Two scientists arguing over a blackboard | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
+| 9 | 910–917 (8 f) | B21 from 0.72 s · Two scientists at a blackboard | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 10 | 918–927 (10 f) | B83 from 0.00 s · Hard stare, close up | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 
 **Text**
@@ -435,7 +436,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | 6 | 974–986 (13 f) | B90 from 0.00 s · Woman looking up, alarmed | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 7 | 987–1003 (17 f) | B13 from 1.88 s · William Shockley himself on TV, Firing Line | Video | Plain | Crop in 170% on the key detail, then scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 8 | 1004–1013 (10 f) | B78 from 0.40 s · Man alone at a desk at night | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
-| 9 | 1014–1035 (22 f) | B85 from 1.44 s · Man waiting in the shadows | Video | Red duotone | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 9 | 1014–1035 (22 f) | B35 from 0.44 s · Two men alone in a dark room | Video | Red duotone | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 10 | 1036–1061 (26 f) | B88 from 1.64 s · Man jabbing his finger | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 11 | 1062–1070 (9 f) | B31 from 0.48 s · A finger being wired to a lie detector | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 12 | 1071–1077 (7 f) | B32 from 0.00 s · Man hooked up to the lie detector | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
@@ -478,8 +479,8 @@ Transitions sit across the cut. They don’t change any frame range below.
 | Shot | Frames | Source | Video or still | Look | Framing and motion (with curves) |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 1107–1120 (14 f) | B36 from 0.00 s · Man in the office glaring down at a colleague | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
-| 2 | 1121–1137 (17 f) | B34 from 0.72 s · Two men corner a third | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
-| 3 | 1138–1149 (12 f) | B35 from 0.00 s · Man grabs his jacket and storms off | Video | Warped screen | Picture on a bowed screen 1520 × 860 at 960, 540 on black. Scale 92 to 100%, blur 12 to 0 px, `out-expo`, 8 f, then 1.5% push, `sine` |
+| 2 | 1121–1137 (17 f) | B34 from 0.72 s · Two men closing in on a third | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 3 | 1138–1149 (12 f) | B85 from 0.40 s · Man in the shadows, then reaching for his coat | Video | Warped screen | Picture on a bowed screen 1520 × 860 at 960, 540 on black. Scale 92 to 100%, blur 12 to 0 px, `out-expo`, 8 f, then 1.5% push, `sine` |
 
 **Text**
 
@@ -493,7 +494,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 
 **Into Scene 9:** Hard cut.
 
-**Do:** He grabs his jacket as FED UP lands.
+**Do:** He reaches for his coat as FED UP lands.
 
 **Don’t:** Don’t cut again after FED UP.
 
@@ -507,7 +508,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 
 | Shot | Frames | Source | Video or still | Look | Framing and motion (with curves) |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1150–1166 (17 f) | B52 from 0.80 s · Man on his feet, refusing his boss | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 1 | 1150–1166 (17 f) | B52 from 0.80 s · Young man in front of his boss’s desk | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 2 | 1167–1183 (17 f) | B37 from 0.00 s · Man in a hat walking out along a street | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 3 | 1184–1213 (30 f) | B57 from 0.00 s · People at a Semiconductor Ltd. door | Video | Plain | Played backwards. Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 4 | 1214–1227 (14 f) | B39 from 0.00 s · Two men facing off across a bank desk | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
@@ -551,7 +552,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | 3 | 1293–1305 (13 f) | B39 from 0.80 s · Two men facing off across a bank desk | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 4 | 1306–1323 (18 f) | Graphic, no clip | Graphic | Number card | Red box 520 × 220 at 960, 540 grows to the full frame, `in-out-expo`, 8 f. Number holds still |
 | 5 | 1324–1333 (10 f) | B44 from 0.00 s · Banker writing, not looking up | Video | Floating clips | Three clips at 620 px wide (this shot, the last one and the next), tilted −14°, +8° and −6°. Group rotates −10° to 0° and scales 90 to 100%, `out-expo`, 10 f |
-| 6 | 1334–1348 (15 f) | B45 from 0.00 s · Banker shaking his head at a customer | Video | Floating clips | Three clips at 620 px wide (this shot, the last one and the next), tilted −14°, +8° and −6°. Group rotates −10° to 0° and scales 90 to 100%, `out-expo`, 10 f |
+| 6 | 1334–1348 (15 f) | B45 from 0.00 s · Banker at his desk with a customer | Video | Floating clips | Three clips at 620 px wide (this shot, the last one and the next), tilted −14°, +8° and −6°. Group rotates −10° to 0° and scales 90 to 100%, `out-expo`, 10 f |
 | 7 | 1349–1359 (11 f) | B43 from 0.52 s · Businessman listening on the phone | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 8 | 1360–1369 (10 f) | B41 from 0.00 s · A red REJECT button lighting up, filmed at Fairchild | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 | 9 | 1370–1379 (10 f) | B75 from 0.00 s · Hand hanging up a telephone | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
@@ -575,7 +576,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 
 **Into Scene 11:** Black gap: the last 3 f of shot 10 (1384–1386) go to full black, no text.
 
-**Do:** The REJECT button must light up on the word “refused”. Find the frame it turns on and put that on the cut. Sound pass: buzzer or clunk.
+**Do:** The REJECT button lights up right on the word “refused”. The clip is already timed so it switches on 1 to 2 f after the cut. Sound pass: buzzer or clunk.
 
 **Don’t:** Don’t write REFUSED on screen. The button already says it.
 
@@ -591,7 +592,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | --- | --- | --- | --- | --- | --- |
 | 1 | 1387–1395 (9 f) | B79 from 0.00 s · Pilot in a small plane, seen from behind | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 2 | 1396–1414 (19 f) | B46 from 0.00 s · Straight-down aerial view, like a survey camera | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
-| 3 | 1415–1438 (24 f) | B79 from 0.60 s · Pilot in a small plane, seen from behind | Video | Warped screen | Picture on a bowed screen 1520 × 860 at 960, 540 on black. Scale 92 to 100%, blur 12 to 0 px, `out-expo`, 8 f, then 1.5% push, `sine` |
+| 3 | 1415–1438 (24 f) | B79 from -0.15 s · Pilot in a small plane, seen from behind | Video | Warped screen | Picture on a bowed screen 1520 × 860 at 960, 540 on black. Scale 92 to 100%, blur 12 to 0 px, `out-expo`, 8 f, then 1.5% push, `sine` |
 | 4 | 1439–1453 (15 f) | B46 from 1.00 s · Straight-down aerial view, like a survey camera | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 5 | 1454–1461 (8 f) | B47 from 0.00 s · Signing a cheque, close up | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 6 | 1462–1483 (22 f) | Graphic, no clip | Graphic | Number card | Red box 520 × 220 at 960, 540 grows to the full frame, `in-out-expo`, 8 f. Number holds still |
@@ -630,9 +631,9 @@ Transitions sit across the cut. They don’t change any frame range below.
 | --- | --- | --- | --- | --- | --- |
 | 1 | 1510–1520 (11 f) | B50 · Fairchild co-founders in discussion | Still | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 2 | 1521–1528 (8 f) | B51 from 0.72 s · Two men turn to look back, dark room | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
-| 3 | 1529–1533 (5 f) | B35 from 0.72 s · Man grabs his jacket and storms off | Video | Red duotone | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
+| 3 | 1529–1533 (5 f) | B85 from 1.40 s · Man in the shadows, then reaching for his coat | Video | Red duotone | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 4 | 1534–1540 (7 f) | B37 from 0.92 s · Man in a hat walking out along a street | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
-| 5 | 1541–1557 (17 f) | B52 from 1.72 s · Man on his feet, refusing his boss | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 5 | 1541–1557 (17 f) | B52 from 1.72 s · Young man in front of his boss’s desk | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 6 | 1558–1575 (18 f) | B22 from 2.84 s · Shockley on TV, black and white, hand to his ear | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 7 | 1576–1585 (10 f) | B13 from 2.80 s · William Shockley himself on TV, Firing Line | Video | Plain | Crop in 170% on the key detail, then scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 8 | 1586–1609 (24 f) | B07 · The eight founders at Fairchild, 1960 | Still | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
@@ -715,9 +716,9 @@ Transitions sit across the cut. They don’t change any frame range below.
 | 5 | 1760–1772 (13 f) | B62 from 0.00 s · Engineers at computers, 1980s | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 6 | 1773–1782 (10 f) | B84 from 0.00 s · Red buttons, close up | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 | 7 | 1783–1800 (18 f) | B11 from 0.92 s · Jerry Sanders, AMD's first president, on stage | Video | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
-| 8 | 1801–1804 (4 f) | B62 from 0.76 s · Engineers at computers, 1980s | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 8 | 1801–1804 (4 f) | B62 from 0.60 s · Engineers at computers, 1980s | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 9 | 1805–1812 (8 f) | B63 from 0.00 s · Don Valentine, Sequoia's founder | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
-| 10 | 1813–1838 (26 f) | B87 from 0.64 s · New office block, blue sky | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
+| 10 | 1813–1838 (26 f) | B87 from -0.20 s · New office block, blue sky | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 11 | 1839–1861 (23 f) | B63 from 0.56 s · Don Valentine, Sequoia's founder | Video | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
 
 **Text**
@@ -755,7 +756,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | --- | --- | --- | --- | --- | --- |
 | 1 | 1862–1892 (31 f) | B67 from 0.00 s · Nasdaq opening bell, June 2014 | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 | 2 | 1893–1899 (7 f) | Graphic, no clip | Graphic | Number card | Red box 520 × 220 at 960, 540 grows to the full frame, `in-out-expo`, 8 f. Number holds still |
-| 3 | 1900–1911 (12 f) | B64 from 0.84 s · Stock exchange trading floor, warm light | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 3 | 1900–1911 (12 f) | B64 from 1.20 s · Stock exchange trading floor, warm light | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 4 | 1912–1922 (11 f) | B65 from 0.00 s · Stock ticker screen, close up | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 5 | 1923–1934 (12 f) | B86 from 0.00 s · Hands grabbing order slips | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 6 | 1935–1966 (32 f) | B89 from 0.00 s · Green curve shooting up a scope | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
@@ -780,7 +781,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 
 **Into Scene 16:** Hard cut.
 
-**Do:** The green curve shoots up behind $2.1 TRILLION. Sound pass: a riser into it.
+**Do:** The scope starts on a flat line and the green curve shoots up behind $2.1 TRILLION. The clip is already timed to the jump. Sound pass: a riser into it.
 
 **Don’t:** Don’t build a chart. The oscilloscope is the chart.
 
@@ -800,7 +801,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | 4 | 2054–2066 (13 f) | B01 · Peter Thiel and Max Levchin with the PayPal logo, photo shown in an interview | Still | Scatter card | Same card and same camera move, still running. New picture on a hard cut |
 | 5 | 2067–2088 (22 f) | B02 from 0.88 s · Young Elon Musk in 1999, CNN | Video | Scatter card | Same card and same camera move, still running. New picture on a hard cut |
 | 6 | 2089–2098 (10 f) | B05 from 1.12 s · 1951 crime hearings: faces at the microphones | Video | Scatter card | Same card and same camera move, still running. New picture on a hard cut |
-| 7 | 2099–2110 (12 f) | B87 from 1.92 s · New office block, blue sky | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 7 | 2099–2110 (12 f) | B87 from 0.40 s · New office block, blue sky | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 | 8 | 2111–2134 (24 f) | B63 from 1.72 s · Don Valentine, Sequoia's founder | Video | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
 | 9 | 2135–2148 (14 f) | B71 from 0.88 s · Packed 1951 crime hearing, wide shot | Video | Red duotone | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 10 | 2149–2161 (13 f) | B04 from 1.36 s · Frank Costello at the 1951 Senate crime hearings | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
@@ -895,7 +896,7 @@ Palantir traces back to it too, and the PayPal mafia everyone knows about? Well 
 
 88 files: 79 videos and 9 stills. Clip #n is file Bnn. #73 to #90 weren’t on the planning page. They were added from films the user had already picked from, to keep up the pace.
 
-59 come from the Internet Archive, and those moments were checked by looking at the frames. 23 come from YouTube, where only preview frames could be checked, so **their start times are approximate**. Look at each one after downloading.
+59 come from the Internet Archive, and every use of them in this plan was checked on the downloaded files, first frame and last. Keep their in-points as written. 23 come from YouTube, where only preview frames could be checked, so **their start times are approximate**. Look at each one after downloading.
 
 | # | Type | Title | From | Scenes |
 | --- | --- | --- | --- | --- |
@@ -919,12 +920,12 @@ Palantir traces back to it too, and the PayPal mafia everyone knows about? Well 
 | 18 | Still | [Bardeen, Shockley and Brattain, 1948](https://www.nobelprize.org/uploads/2018/06/bardeen-shockley-brattain-1948.jpg) |  | 3 |
 | 19 | Video | [Man in a suit lecturing young engineers at a blackboard](https://archive.org/details/Vista_Color_Fairchild_Reel_65?start=19) | 0:19 | 4 |
 | 20 | Video | [Wide shot down a busy Fairchild lab](https://archive.org/details/Vista_Color_Fairchild_Reel_65?start=330) | 5:30 | 3, 4 |
-| 21 | Video | [Two scientists arguing over a blackboard](https://archive.org/details/ShockleyBardeenBrattainTheTransistor?start=345) | 5:45 | 4, 6 |
+| 21 | Video | [Two scientists at a blackboard](https://archive.org/details/ShockleyBardeenBrattainTheTransistor?start=345) | 5:45 | 4, 6 |
 | 22 | Video | [Shockley on TV, black and white, hand to his ear](https://www.youtube.com/watch?v=PczRdOUI5wQ&t=125s) | 2:05 | 5, 6, 12 |
-| 23 | Video | [Furious boss behind his desk, 1954 drama](https://archive.org/details/gov.archives.arc.657141?start=482) | 8:02 | 2, 5 |
+| 23 | Video | [Stern boss behind his desk, 1954 drama](https://archive.org/details/gov.archives.arc.657141?start=482) | 8:02 | 2, 5 |
 | 24 | Video | [Boss barking from a leather armchair](https://archive.org/details/Telephone_Courtesy?start=1404) | 23:24 | 5 |
 | 25 | Video | [Three men staring each other down](https://archive.org/details/gov.archives.arc.657141?start=932) | 15:32 | 1 |
-| 26 | Video | [Two men face to face, about to fight](https://archive.org/details/gov.archives.arc.657141?start=418) | 6:58 | 6 |
+| 26 | Video | [Two men face to face](https://archive.org/details/gov.archives.arc.657141?start=418) | 6:58 | 6 |
 | 27 | Still | [Shockley in front of his equations](https://www.youtube.com/watch?v=PczRdOUI5wQ&t=83s) | 1:23 | 3, 6 |
 | 28 | Video | [Extreme close up of a mouth talking](https://archive.org/details/gov.archives.arc.657141?start=1190) | 19:50 | 6 |
 | 29 | Video | [Secretary writing at her desk, 1950](https://archive.org/details/0241_Office_Etiquette_E00923_12_00_57_00?start=425) | 7:05 | 7 |
@@ -932,25 +933,25 @@ Palantir traces back to it too, and the PayPal mafia everyone knows about? Well 
 | 31 | Video | [A finger being wired to a lie detector](https://archive.org/details/gov.archives.arc.657141?start=675) | 11:15 | 7 |
 | 32 | Video | [Man hooked up to the lie detector](https://archive.org/details/gov.archives.arc.657141?start=804) | 13:24 | 7 |
 | 33 | Video | [Second man being tested, needle operator behind](https://archive.org/details/gov.archives.arc.657141?start=997) | 16:37 | 7 |
-| 34 | Video | [Two men corner a third](https://archive.org/details/gov.archives.arc.657141?start=1447) | 24:07 | 1, 8 |
-| 35 | Video | [Man grabs his jacket and storms off](https://archive.org/details/gov.archives.arc.657141?start=160) | 2:40 | 8, 12 |
+| 34 | Video | [Two men closing in on a third](https://archive.org/details/gov.archives.arc.657141?start=1447) | 24:07 | 1, 8 |
+| 35 | Video | [Two men alone in a dark room](https://archive.org/details/gov.archives.arc.657141?start=160) | 2:40 | 1, 7 |
 | 36 | Video | [Man in the office glaring down at a colleague](https://archive.org/details/0241_Office_Etiquette_E00923_12_00_57_00?start=625) | 10:25 | 8 |
 | 37 | Video | [Man in a hat walking out along a street](https://archive.org/details/Telephone_Courtesy?start=498) | 8:18 | 9, 12, 13 |
 | 38 | Video | [Giant bank vault door](https://archive.org/details/Usingthe1947?start=169) | 2:49 | 9 |
 | 39 | Video | [Two men facing off across a bank desk](https://archive.org/details/Usingthe1947?start=221) | 3:41 | 9, 10 |
 | 40 | Video | [New York Stock Exchange floor from above, very dark](https://archive.org/details/0803_Vista_Stock_Shots_New_York_Stock_Exchange_13_00_55_00?start=457) | 7:37 | 9, 15 |
-| 41 | Video | [A red REJECT button lighting up, filmed at Fairchild](https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00?start=749) | 12:29 | 10 |
+| 41 | Video | [A red REJECT button lighting up, filmed at Fairchild](https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00?start=740) | 12:20.80 | 10 |
 | 42 | Video | [Two silhouettes on the phone, orange and blue](https://archive.org/details/0581_Vista_Stock_Shots_Office_Communications_and_Machines_06_12_06_00?start=218) | 3:38 | 10 |
 | 43 | Video | [Businessman listening on the phone](https://archive.org/details/StoryWit1950?start=938) | 15:38 | 10 |
 | 44 | Video | [Banker writing, not looking up](https://archive.org/details/Usingthe1947?start=273) | 4:33 | 10 |
-| 45 | Video | [Banker shaking his head at a customer](https://archive.org/details/Usingthe1947?start=325) | 5:25 | 10 |
+| 45 | Video | [Banker at his desk with a customer](https://archive.org/details/Usingthe1947?start=325) | 5:25 | 10 |
 | 46 | Video | [Straight-down aerial view, like a survey camera](https://archive.org/details/casjhsj_000080?start=441) | 7:21 | 11, 16 |
 | 47 | Video | [Signing a cheque, close up](https://archive.org/details/Usingthe1947?start=429) | 7:09 | 11 |
 | 48 | Video | [Dollar bill being inspected](https://www.youtube.com/watch?v=gH602iQ3wXg&t=871s) | 14:31 | 11 |
 | 49 | Video | [US banknotes being printed, newsreel (crop the AP logo)](https://www.youtube.com/watch?v=FdzR1onyYjE&t=43s) | 0:43 | 11 |
 | 50 | Still | [Fairchild co-founders in discussion (check the licence)](https://www.computerhistory.org/revolution/digital-logic/12/329/1420) |  | 12 |
 | 51 | Video | [Two men turn to look back, dark room](https://archive.org/details/gov.archives.arc.657141?start=611) | 10:11 | 1, 12 |
-| 52 | Video | [Man on his feet, refusing his boss](https://archive.org/details/gov.archives.arc.657141?start=353) | 5:53 | 2, 9, 12 |
+| 52 | Video | [Young man in front of his boss’s desk](https://archive.org/details/gov.archives.arc.657141?start=353) | 5:53 | 2, 9, 12 |
 | 53 | Video | [The Fairchild name on a glowing oscilloscope](https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00?start=180) | 3:00 | 13, 15 |
 | 55 | Video | [Fairchild assembly line, colour](https://archive.org/details/Vista_Color_Fairchild_Reel_65?start=136) | 2:16 | 2, 13 |
 | 56 | Video | [Fairchild's own TV briefing, 1967](https://www.youtube.com/watch?v=z47Gv2cdFtA&t=896s) | 14:56 | 13 |
@@ -981,11 +982,11 @@ Palantir traces back to it too, and the PayPal mafia everyone knows about? Well 
 | 82 | Video | [Two men working a UNIVAC](https://archive.org/details/univac1954?start=24) | 0:24 | 3 |
 | 83 | Video | [Hard stare, close up](https://archive.org/details/gov.archives.arc.657141?start=1383) | 23:03 | 6 |
 | 84 | Video | [Red buttons, close up](https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00?start=800) | 13:20 | 14 |
-| 85 | Video | [Man waiting in the shadows](https://archive.org/details/gov.archives.arc.657141?start=96) | 1:36 | 1, 6, 7 |
+| 85 | Video | [Man in the shadows, then reaching for his coat](https://archive.org/details/gov.archives.arc.657141?start=96) | 1:36 | 6, 8, 12 |
 | 86 | Video | [Hands grabbing order slips](https://archive.org/details/0803_Vista_Stock_Shots_New_York_Stock_Exchange_13_00_55_00?start=1788) | 29:48 | 15 |
 | 87 | Video | [New office block, blue sky](https://archive.org/details/casjhsj_000080?start=2207) | 36:47 | 13, 14, 16 |
 | 88 | Video | [Man jabbing his finger](https://archive.org/details/gov.archives.arc.657141?start=1125) | 18:45 | 5, 6, 7 |
-| 89 | Video | [Green curve shooting up a scope](https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00?start=852) | 14:12 | 15 |
+| 89 | Video | [Green curve shooting up a scope](https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00?start=854) | 14:14.50 | 15 |
 | 90 | Video | [Woman looking up, alarmed](https://archive.org/details/gov.archives.arc.657141?start=289) | 4:49 | 7 |
 
 **Get these stills by hand**
