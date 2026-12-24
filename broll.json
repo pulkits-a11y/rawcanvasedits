@@ -3,639 +3,779 @@
  "clips": [
   {
    "id": "B01",
-   "line": "L01",
    "title": "Peter Thiel and Max Levchin with the PayPal logo, photo shown in an interview",
    "kind": "still",
    "url": "https://www.youtube.com/watch?v=vV7YgnPUxcU",
    "start": "15:31",
-   "end": "15:34"
+   "end": "15:34.0",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=-qx0xyV2iyg",
+     "start": "10:18",
+     "end": "10:21.0"
+    }
+   ]
   },
   {
    "id": "B02",
-   "line": "L01",
    "title": "Young Elon Musk in 1999, CNN",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=s9mczdODqzo",
    "start": "0:29",
-   "end": "0:32"
+   "end": "0:32.7"
   },
   {
    "id": "B03",
-   "line": "L01",
    "title": "Alex Karp inside Palantir's office",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=RG9fdLzxTaw",
    "start": "10:14",
-   "end": "10:17"
+   "end": "10:17.0",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=wWxWTfjTR5A",
+     "start": "15:12",
+     "end": "15:15.0"
+    }
+   ]
   },
   {
    "id": "B04",
-   "line": "L01",
    "title": "Frank Costello at the 1951 Senate crime hearings (crop the Pathé logo)",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=WKGganSXFTc",
    "start": "0:55",
-   "end": "0:58"
+   "end": "0:58.1",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=FAFy0wPqxJA",
+     "start": "1:18",
+     "end": "1:21.1"
+    }
+   ]
   },
   {
    "id": "B05",
-   "line": "L01",
    "title": "1951 crime hearings: faces at the microphones",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=FAFy0wPqxJA",
    "start": "2:37",
-   "end": "2:40"
+   "end": "2:40.0",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=iY88eb4tfDk",
+     "start": "0:26",
+     "end": "0:29.0"
+    }
+   ]
   },
   {
    "id": "B06",
-   "line": "L01",
    "title": "Silicon Valley from the air, 1960s",
    "kind": "video",
    "url": "https://archive.org/details/casjhsj_000080",
    "start": "9:27",
-   "end": "9:30"
+   "end": "9:30.0"
   },
   {
    "id": "B07",
-   "line": "L02",
    "title": "The eight founders at Fairchild, 1960 (Wayne Miller, Magnum: needs a licence)",
    "kind": "still",
    "url": "https://www.computerhistory.org/revolution/digital-logic/12/275/1388"
   },
   {
    "id": "B08",
-   "line": "L02",
    "title": "Engineers in a Fairchild lab, colour film",
    "kind": "video",
    "url": "https://archive.org/details/Vista_Color_Fairchild_Reel_65",
    "start": "0:58",
-   "end": "1:01"
+   "end": "1:01.0"
   },
   {
    "id": "B09",
-   "line": "L02",
    "title": "Staff toasting Shockley's Nobel Prize, 1956",
    "kind": "still",
    "url": "https://www.computerhistory.org/revolution/digital-logic/12/275/1390"
   },
   {
    "id": "B10",
-   "line": "L02",
    "title": "Intel 4004 chip, close up",
    "kind": "still",
    "url": "https://www.youtube.com/watch?v=cVD5qKIY6ZM",
    "start": "1:39",
-   "end": "1:42"
+   "end": "1:42.0"
   },
   {
    "id": "B11",
-   "line": "L02",
    "title": "Jerry Sanders, AMD's first president, on stage",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=cZAY1zAWKhE",
    "start": "14:44",
-   "end": "14:47"
+   "end": "14:47.0"
   },
   {
    "id": "B12",
-   "line": "L02",
    "title": "Young Steve Jobs on stage, 1984",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=2B-XwPjn9YY",
    "start": "2:35",
-   "end": "2:38"
+   "end": "2:38.0",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=DH1JVf3l9XY",
+     "start": "4:41",
+     "end": "4:44.0"
+    }
+   ]
   },
   {
    "id": "B13",
-   "line": "L03",
    "title": "William Shockley himself on TV, Firing Line",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=7JOIqkh2ms8",
    "start": "14:52",
-   "end": "14:55"
+   "end": "14:56.4",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=PczRdOUI5wQ",
+     "start": "2:05",
+     "end": "2:09.4"
+    }
+   ]
   },
   {
    "id": "B14",
-   "line": "L03",
    "title": "Nobel Prize ceremony, 1950 (crop the Pathé logo)",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=j6jV9n1XswA",
    "start": "1:51",
-   "end": "1:54"
+   "end": "1:54.0",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=3-NLTcQAlb8",
+     "start": "1:30",
+     "end": "1:33.0"
+    }
+   ]
   },
   {
    "id": "B15",
-   "line": "L03",
    "title": "An early transistor, black and white close up",
    "kind": "video",
    "url": "https://archive.org/details/ShockleyBardeenBrattainTheTransistor",
    "start": "6:58",
-   "end": "7:01"
+   "end": "7:01.0"
   },
   {
    "id": "B16",
-   "line": "L03",
    "title": "Room-sized UNIVAC computer, 1954",
    "kind": "video",
    "url": "https://archive.org/details/univac1954",
    "start": "0:08",
-   "end": "0:11"
+   "end": "0:11.0"
   },
   {
    "id": "B17",
-   "line": "L03",
    "title": "Rows of tiny chips on a wafer, close up",
    "kind": "video",
    "url": "https://archive.org/details/Vista_Color_Fairchild_Reel_65",
    "start": "8:45",
-   "end": "8:48"
+   "end": "8:48.0"
   },
   {
    "id": "B18",
-   "line": "L03",
    "title": "Bardeen, Shockley and Brattain, 1948",
    "kind": "still",
    "url": "https://www.nobelprize.org/uploads/2018/06/bardeen-shockley-brattain-1948.jpg"
   },
   {
    "id": "B19",
-   "line": "L04",
    "title": "Man in a suit lecturing young engineers at a blackboard",
    "kind": "video",
    "url": "https://archive.org/details/Vista_Color_Fairchild_Reel_65",
    "start": "0:19",
-   "end": "0:22"
+   "end": "0:22.0"
   },
   {
    "id": "B20",
-   "line": "L04",
    "title": "Wide shot down a busy Fairchild lab",
    "kind": "video",
    "url": "https://archive.org/details/Vista_Color_Fairchild_Reel_65",
    "start": "5:30",
-   "end": "5:33"
+   "end": "5:33.3"
   },
   {
    "id": "B21",
-   "line": "L04",
    "title": "Two scientists arguing over a blackboard",
    "kind": "video",
    "url": "https://archive.org/details/ShockleyBardeenBrattainTheTransistor",
    "start": "5:45",
-   "end": "5:48"
+   "end": "5:48.0"
   },
   {
    "id": "B22",
-   "line": "L05",
    "title": "Shockley on TV, black and white, hand to his ear",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=PczRdOUI5wQ",
    "start": "2:05",
-   "end": "2:08"
+   "end": "2:09.8"
   },
   {
    "id": "B23",
-   "line": "L05",
    "title": "Furious boss behind his desk, 1954 drama",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "8:02",
-   "end": "8:05"
+   "end": "8:05.0"
   },
   {
    "id": "B24",
-   "line": "L05",
    "title": "Boss barking from a leather armchair",
    "kind": "video",
    "url": "https://archive.org/details/Telephone_Courtesy",
    "start": "23:24",
-   "end": "23:27"
+   "end": "23:27.0"
   },
   {
    "id": "B25",
-   "line": "L06",
    "title": "Three men staring each other down",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "15:32",
-   "end": "15:35"
+   "end": "15:35.0"
   },
   {
    "id": "B26",
-   "line": "L06",
    "title": "Two men face to face, about to fight",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "6:58",
-   "end": "7:01"
+   "end": "7:01.0"
   },
   {
    "id": "B27",
-   "line": "L06",
    "title": "Shockley in front of his equations",
    "kind": "still",
    "url": "https://www.youtube.com/watch?v=PczRdOUI5wQ",
    "start": "1:23",
-   "end": "1:26"
+   "end": "1:26.0"
   },
   {
    "id": "B28",
-   "line": "L06",
    "title": "Extreme close up of a mouth talking",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "19:50",
-   "end": "19:53"
+   "end": "19:53.0"
   },
   {
    "id": "B29",
-   "line": "L07",
    "title": "Secretary writing at her desk, 1950",
    "kind": "video",
    "url": "https://archive.org/details/0241_Office_Etiquette_E00923_12_00_57_00",
    "start": "7:05",
-   "end": "7:08"
+   "end": "7:08.0"
   },
   {
    "id": "B30",
-   "line": "L07",
    "title": "Hands on an old typewriter, dark colour film",
    "kind": "video",
    "url": "https://archive.org/details/0581_Vista_Stock_Shots_Office_Communications_and_Machines_06_12_06_00",
    "start": "8:50",
-   "end": "8:53"
+   "end": "8:53.0"
   },
   {
    "id": "B31",
-   "line": "L07",
    "title": "A finger being wired to a lie detector",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "11:15",
-   "end": "11:18"
+   "end": "11:18.0"
   },
   {
    "id": "B32",
-   "line": "L07",
    "title": "Man hooked up to the lie detector",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "13:24",
-   "end": "13:27"
+   "end": "13:27.0"
   },
   {
    "id": "B33",
-   "line": "L07",
    "title": "Second man being tested, needle operator behind",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "16:37",
-   "end": "16:40"
+   "end": "16:40.0"
   },
   {
    "id": "B34",
-   "line": "L08",
    "title": "Two men corner a third",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "24:07",
-   "end": "24:10"
+   "end": "24:10.0"
   },
   {
    "id": "B35",
-   "line": "L08",
    "title": "Man grabs his jacket and storms off",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "2:40",
-   "end": "2:43"
+   "end": "2:43.0"
   },
   {
    "id": "B36",
-   "line": "L08",
    "title": "Man in the office glaring down at a colleague",
    "kind": "video",
    "url": "https://archive.org/details/0241_Office_Etiquette_E00923_12_00_57_00",
    "start": "10:25",
-   "end": "10:28"
+   "end": "10:28.0"
   },
   {
    "id": "B37",
-   "line": "L09",
    "title": "Man in a hat walking out along a street",
    "kind": "video",
    "url": "https://archive.org/details/Telephone_Courtesy",
    "start": "8:18",
-   "end": "8:21"
+   "end": "8:21.2"
   },
   {
    "id": "B38",
-   "line": "L09",
    "title": "Giant bank vault door",
    "kind": "video",
    "url": "https://archive.org/details/Usingthe1947",
    "start": "2:49",
-   "end": "2:52"
+   "end": "2:52.0"
   },
   {
    "id": "B39",
-   "line": "L09",
    "title": "Two men facing off across a bank desk",
    "kind": "video",
    "url": "https://archive.org/details/Usingthe1947",
    "start": "3:41",
-   "end": "3:44"
+   "end": "3:44.0"
   },
   {
    "id": "B40",
-   "line": "L09",
    "title": "New York Stock Exchange floor from above, very dark",
    "kind": "video",
    "url": "https://archive.org/details/0803_Vista_Stock_Shots_New_York_Stock_Exchange_13_00_55_00",
    "start": "7:37",
-   "end": "7:40"
+   "end": "7:40.0"
   },
   {
    "id": "B41",
-   "line": "L10",
    "title": "A red REJECT button lighting up, filmed at Fairchild",
    "kind": "video",
    "url": "https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00",
    "start": "12:29",
-   "end": "12:32"
+   "end": "12:32.0"
   },
   {
    "id": "B42",
-   "line": "L10",
    "title": "Two silhouettes on the phone, orange and blue",
    "kind": "video",
    "url": "https://archive.org/details/0581_Vista_Stock_Shots_Office_Communications_and_Machines_06_12_06_00",
    "start": "3:38",
-   "end": "3:41"
+   "end": "3:41.0"
   },
   {
    "id": "B43",
-   "line": "L10",
    "title": "Businessman listening on the phone",
    "kind": "video",
    "url": "https://archive.org/details/StoryWit1950",
    "start": "15:38",
-   "end": "15:41"
+   "end": "15:41.0"
   },
   {
    "id": "B44",
-   "line": "L10",
    "title": "Banker writing, not looking up",
    "kind": "video",
    "url": "https://archive.org/details/Usingthe1947",
    "start": "4:33",
-   "end": "4:36"
+   "end": "4:36.0"
   },
   {
    "id": "B45",
-   "line": "L10",
    "title": "Banker shaking his head at a customer",
    "kind": "video",
    "url": "https://archive.org/details/Usingthe1947",
    "start": "5:25",
-   "end": "5:28"
+   "end": "5:28.0"
   },
   {
    "id": "B46",
-   "line": "L11",
    "title": "Straight-down aerial view, like a survey camera",
    "kind": "video",
    "url": "https://archive.org/details/casjhsj_000080",
    "start": "7:21",
-   "end": "7:24"
+   "end": "7:24.6"
   },
   {
    "id": "B47",
-   "line": "L11",
    "title": "Signing a cheque, close up",
    "kind": "video",
    "url": "https://archive.org/details/Usingthe1947",
    "start": "7:09",
-   "end": "7:12"
+   "end": "7:12.0"
   },
   {
    "id": "B48",
-   "line": "L11",
    "title": "Dollar bill being inspected",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=gH602iQ3wXg",
    "start": "14:31",
-   "end": "14:34"
+   "end": "14:34.0",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=FdzR1onyYjE",
+     "start": "0:43",
+     "end": "0:46.0"
+    }
+   ]
   },
   {
    "id": "B49",
-   "line": "L11",
    "title": "US banknotes being printed, newsreel (crop the AP logo)",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=FdzR1onyYjE",
    "start": "0:43",
-   "end": "0:46"
+   "end": "0:46.0"
   },
   {
    "id": "B50",
-   "line": "L12",
    "title": "Fairchild co-founders in discussion (check the licence)",
    "kind": "still",
    "url": "https://www.computerhistory.org/revolution/digital-logic/12/329/1420"
   },
   {
    "id": "B51",
-   "line": "L12",
    "title": "Two men turn to look back, dark room",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "10:11",
-   "end": "10:14"
+   "end": "10:14.0"
   },
   {
    "id": "B52",
-   "line": "L12",
    "title": "Man on his feet, refusing his boss",
    "kind": "video",
    "url": "https://archive.org/details/gov.archives.arc.657141",
    "start": "5:53",
-   "end": "5:56"
+   "end": "5:56.6"
   },
   {
    "id": "B53",
-   "line": "L13",
    "title": "The Fairchild name on a glowing oscilloscope",
    "kind": "video",
    "url": "https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00",
    "start": "3:00",
-   "end": "3:03"
-  },
-  {
-   "id": "B54",
-   "line": "L13",
-   "title": "Silicon going into a red-hot furnace",
-   "kind": "video",
-   "url": "https://archive.org/details/Vista_Color_Fairchild_Reel_65",
-   "start": "6:48",
-   "end": "6:51"
+   "end": "3:03.2"
   },
   {
    "id": "B55",
-   "line": "L13",
    "title": "Fairchild assembly line, colour",
    "kind": "video",
    "url": "https://archive.org/details/Vista_Color_Fairchild_Reel_65",
    "start": "2:16",
-   "end": "2:19"
+   "end": "2:19.0"
   },
   {
    "id": "B56",
-   "line": "L13",
    "title": "Fairchild's own TV briefing, 1967",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=z47Gv2cdFtA",
    "start": "14:56",
-   "end": "14:59"
+   "end": "14:59.0"
   },
   {
    "id": "B57",
-   "line": "L13",
    "title": "People at a Semiconductor Ltd. door (play it backwards so they leave)",
    "kind": "video",
    "url": "https://archive.org/details/Vista_Color_Fairchild_Reel_65",
    "start": "12:00",
-   "end": "12:03"
+   "end": "12:03.0"
   },
   {
    "id": "B58",
-   "line": "L13",
    "title": "The original Fairchild building",
    "kind": "still",
    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Fairchild_Bldg.jpg"
   },
   {
    "id": "B59",
-   "line": "L14",
    "title": "Moore and Noyce at Intel, 1970",
    "kind": "still",
    "url": "https://en.wikipedia.org/wiki/File:Gordon_Moore_and_Robert_Noyce_at_Intel_in_1970.png"
   },
   {
    "id": "B60",
-   "line": "L14",
    "title": "Robert Noyce giving a lecture",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=AfxUq_QrpyY",
    "start": "20:53",
-   "end": "20:56"
+   "end": "20:56.0",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=aFk6ul4fE-g",
+     "start": "4:38",
+     "end": "4:41.0"
+    }
+   ]
   },
   {
    "id": "B61",
-   "line": "L14",
    "title": "Gordon Moore, older, laughing",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=aFk6ul4fE-g",
    "start": "4:38",
-   "end": "4:41"
+   "end": "4:41.0"
   },
   {
    "id": "B62",
-   "line": "L14",
    "title": "Engineers at computers, 1980s",
    "kind": "video",
    "url": "https://archive.org/details/Intel3861987",
    "start": "4:36",
-   "end": "4:39"
+   "end": "4:39.0"
   },
   {
    "id": "B63",
-   "line": "L14",
    "title": "Don Valentine, Sequoia's founder",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=U0zcwDig58s",
    "start": "3:44",
-   "end": "3:47"
+   "end": "3:47.9"
   },
   {
    "id": "B64",
-   "line": "L15",
    "title": "Stock exchange trading floor, warm light",
    "kind": "video",
    "url": "https://archive.org/details/0803_Vista_Stock_Shots_New_York_Stock_Exchange_13_00_55_00",
    "start": "25:38",
-   "end": "25:41"
+   "end": "25:41.0"
   },
   {
    "id": "B65",
-   "line": "L15",
    "title": "Stock ticker screen, close up",
    "kind": "video",
    "url": "https://archive.org/details/0803_Vista_Stock_Shots_New_York_Stock_Exchange_13_00_55_00",
    "start": "24:15",
-   "end": "24:18"
+   "end": "24:18.0"
   },
   {
    "id": "B66",
-   "line": "L15",
    "title": "Glowing red digits climbing on a meter",
    "kind": "video",
    "url": "https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00",
    "start": "8:10",
-   "end": "8:13"
+   "end": "8:13.0"
   },
   {
    "id": "B67",
-   "line": "L15",
    "title": "Nasdaq opening bell, June 2014",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=ts30iesal5s",
    "start": "5:38",
-   "end": "5:41"
+   "end": "5:41.0"
   },
   {
    "id": "B68",
-   "line": "L15",
    "title": "Nasdaq tower in Times Square, 2015",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=cOnZzE5mMws",
    "start": "5:25",
-   "end": "5:28"
+   "end": "5:28.0"
   },
   {
    "id": "B69",
-   "line": "L16",
    "title": "Alex Karp, Palantir's boss, interview",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=wWxWTfjTR5A",
    "start": "10:08",
-   "end": "10:11"
+   "end": "10:11.2",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=RG9fdLzxTaw",
+     "start": "10:14",
+     "end": "10:17.2"
+    }
+   ]
   },
   {
    "id": "B70",
-   "line": "L16",
    "title": "Peter Thiel, co-founder of both PayPal and Palantir",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=ax4IsNzPcXU",
    "start": "3:28",
-   "end": "3:31"
+   "end": "3:31.0",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=RPN_Yl5CazU",
+     "start": "1:27",
+     "end": "1:30.0"
+    }
+   ]
   },
   {
    "id": "B71",
-   "line": "L16",
    "title": "Packed 1951 crime hearing, wide shot (crop the Pathé logo)",
    "kind": "video",
    "url": "https://www.youtube.com/watch?v=iY88eb4tfDk",
    "start": "0:26",
-   "end": "0:29"
+   "end": "0:29.0",
+   "backups": [
+    {
+     "url": "https://www.youtube.com/watch?v=FAFy0wPqxJA",
+     "start": "2:37",
+     "end": "2:40.0"
+    }
+   ]
   },
   {
    "id": "B72",
-   "line": "L16",
    "title": "Silicon Valley rooftops, 1960s, for the loop back to the hook",
    "kind": "video",
    "url": "https://archive.org/details/casjhsj_000080",
    "start": "41:00",
-   "end": "41:03"
+   "end": "41:03.0"
+  },
+  {
+   "id": "B73",
+   "title": "Test needles touching a chip",
+   "kind": "video",
+   "url": "https://archive.org/details/Vista_Color_Fairchild_Reel_65",
+   "start": "9:24",
+   "end": "9:27.0"
+  },
+  {
+   "id": "B74",
+   "title": "Rows of workers in white caps",
+   "kind": "video",
+   "url": "https://archive.org/details/Vista_Color_Fairchild_Reel_65",
+   "start": "12:39",
+   "end": "12:42.0"
+  },
+  {
+   "id": "B75",
+   "title": "Hand hanging up a telephone",
+   "kind": "video",
+   "url": "https://archive.org/details/StoryWit1950",
+   "start": "14:29",
+   "end": "14:32.0"
+  },
+  {
+   "id": "B76",
+   "title": "A silent phone on a desk",
+   "kind": "video",
+   "url": "https://archive.org/details/Telephone_Courtesy",
+   "start": "11:19",
+   "end": "11:22.0"
+  },
+  {
+   "id": "B78",
+   "title": "Man alone at a desk at night",
+   "kind": "video",
+   "url": "https://archive.org/details/Usingthe1947",
+   "start": "6:17",
+   "end": "6:20.0"
+  },
+  {
+   "id": "B79",
+   "title": "Pilot in a small plane, seen from behind",
+   "kind": "video",
+   "url": "https://archive.org/details/casjhsj_000080",
+   "start": "1:03",
+   "end": "1:06.0"
+  },
+  {
+   "id": "B80",
+   "title": "Three men crowd round a desk",
+   "kind": "video",
+   "url": "https://archive.org/details/gov.archives.arc.657141",
+   "start": "14:28",
+   "end": "14:31.0"
+  },
+  {
+   "id": "B81",
+   "title": "Typewriter arm against the paper",
+   "kind": "video",
+   "url": "https://archive.org/details/0581_Vista_Stock_Shots_Office_Communications_and_Machines_06_12_06_00",
+   "start": "11:57",
+   "end": "12:00.0"
+  },
+  {
+   "id": "B82",
+   "title": "Two men working a UNIVAC",
+   "kind": "video",
+   "url": "https://archive.org/details/univac1954",
+   "start": "0:24",
+   "end": "0:27.0"
+  },
+  {
+   "id": "B83",
+   "title": "Hard stare, close up",
+   "kind": "video",
+   "url": "https://archive.org/details/gov.archives.arc.657141",
+   "start": "23:03",
+   "end": "23:06.0"
+  },
+  {
+   "id": "B84",
+   "title": "Red buttons, close up",
+   "kind": "video",
+   "url": "https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00",
+   "start": "13:20",
+   "end": "13:23.0"
+  },
+  {
+   "id": "B85",
+   "title": "Man waiting in the shadows",
+   "kind": "video",
+   "url": "https://archive.org/details/gov.archives.arc.657141",
+   "start": "1:36",
+   "end": "1:39.6"
+  },
+  {
+   "id": "B86",
+   "title": "Hands grabbing order slips",
+   "kind": "video",
+   "url": "https://archive.org/details/0803_Vista_Stock_Shots_New_York_Stock_Exchange_13_00_55_00",
+   "start": "29:48",
+   "end": "29:51.0"
+  },
+  {
+   "id": "B87",
+   "title": "New office block, blue sky",
+   "kind": "video",
+   "url": "https://archive.org/details/casjhsj_000080",
+   "start": "36:47",
+   "end": "36:50.6"
+  },
+  {
+   "id": "B88",
+   "title": "Man jabbing his finger",
+   "kind": "video",
+   "url": "https://archive.org/details/gov.archives.arc.657141",
+   "start": "18:45",
+   "end": "18:48.9"
+  },
+  {
+   "id": "B89",
+   "title": "Green curve shooting up a scope",
+   "kind": "video",
+   "url": "https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00",
+   "start": "14:12",
+   "end": "14:15.0"
+  },
+  {
+   "id": "B90",
+   "title": "Woman looking up, alarmed",
+   "kind": "video",
+   "url": "https://archive.org/details/gov.archives.arc.657141",
+   "start": "4:49",
+   "end": "4:52.0"
   }
  ]
 }

@@ -1,0 +1,343 @@
+{
+ "title": "Fairchild mafia",
+ "looks": [],
+ "lines": [
+  {
+   "id": "L01",
+   "start": 0,
+   "end": 9.48,
+   "words": "Everyone knows about the PayPal Mafia, even the Palantir Mafia. But this, this is the most powerful mafia in Silicon Valley, and it was started by a group of traitors.",
+   "planned": true,
+   "types": [
+    "Full Cover",
+    "Special B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "images": []
+  },
+  {
+   "id": "L02",
+   "start": 9.48,
+   "end": 17.8,
+   "words": "They were eight nerds who betrayed their boss who was a Nobel Prize winner and ended up behind some of the biggest companies in the world. Intel. AMD. Apple. Even PayPal.",
+   "planned": true,
+   "types": [
+    "Full Cover",
+    "Special B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "images": []
+  },
+  {
+   "id": "L03",
+   "start": 17.8,
+   "end": 26.56,
+   "words": "In 1957 they worked for William Shockley, A Nobel Prize winner and the man who helped invent the transistor, the tiny switch that's inside literally every computer on Earth.",
+   "planned": true,
+   "types": [
+    "Special B-roll",
+    "Half Cover"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "images": []
+  },
+  {
+   "id": "L04",
+   "start": 26.56,
+   "end": 28.72,
+   "words": "He had handpicked all eight to work for him.",
+   "planned": true,
+   "types": [
+    "B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    19,
+    20,
+    21
+   ],
+   "images": []
+  },
+  {
+   "id": "L05",
+   "start": 28.72,
+   "end": 31.56,
+   "words": "And Shockley? He was a genuine NIGHTMARE of a boss.",
+   "planned": true,
+   "types": [
+    "Text Centerpiece",
+    "Special B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    22,
+    23,
+    24
+   ],
+   "images": []
+  },
+  {
+   "id": "L06",
+   "start": 31.56,
+   "end": 37.12,
+   "words": "Shockley treated his own employees like competitors. He was paranoid, insulted them, tried to steal credit for their work.",
+   "planned": true,
+   "types": [
+    "Special B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    25,
+    26,
+    27,
+    28
+   ],
+   "images": []
+  },
+  {
+   "id": "L07",
+   "start": 37.12,
+   "end": 44.28,
+   "words": "When a secretary accidentally cut her finger at work, Shockley decided it was a plot against him and literally ordered lie detector tests for everyone.",
+   "planned": true,
+   "types": [
+    "Special B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "images": []
+  },
+  {
+   "id": "L08",
+   "start": 44.28,
+   "end": 46.04,
+   "words": "And everyone finally got fed up.",
+   "planned": true,
+   "types": [
+    "Text Centerpiece"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    34,
+    35,
+    36
+   ],
+   "images": []
+  },
+  {
+   "id": "L09",
+   "start": 46.04,
+   "end": 51.2,
+   "words": "So they decided to leave and start their own company. But there was a problem. Venture capital didn't exist yet-",
+   "planned": true,
+   "types": [
+    "B-roll",
+    "Text Centerpiece"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    37,
+    38,
+    39,
+    40
+   ],
+   "images": []
+  },
+  {
+   "id": "L10",
+   "start": 51.2,
+   "end": 55.52,
+   "words": "So they approached literally 35 different companies, but they all refused to fund them.",
+   "planned": true,
+   "types": [
+    "Full Cover",
+    "Special B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    45,
+    44,
+    43,
+    42,
+    41
+   ],
+   "images": []
+  },
+  {
+   "id": "L11",
+   "start": 55.52,
+   "end": 60.4,
+   "words": "But then a company called Fairchild Camera decided to give them 1.4 million dollars.",
+   "planned": true,
+   "types": [
+    "Full Cover",
+    "B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    49,
+    48,
+    47,
+    46
+   ],
+   "images": []
+  },
+  {
+   "id": "L12",
+   "start": 60.4,
+   "end": 64.4,
+   "words": "So all eight quit on the same day, and Shockley called them the Traitorous Eight.",
+   "planned": true,
+   "types": [
+    "Text Centerpiece",
+    "Special B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    52,
+    51,
+    50
+   ],
+   "images": []
+  },
+  {
+   "id": "L13",
+   "start": 64.4,
+   "end": 69,
+   "words": "Their company became Fairchild Semiconductor, and soon they left to start companies of their own too.",
+   "planned": true,
+   "types": [
+    "B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    58,
+    57,
+    56,
+    55,
+    53
+   ],
+   "images": []
+  },
+  {
+   "id": "L14",
+   "start": 69,
+   "end": 74.44,
+   "words": "Two of the eight started Intel, another group? They started AMD, and the guy who ran sales started Sequoia Capital.",
+   "planned": true,
+   "types": [
+    "Half Cover"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    63,
+    62,
+    61,
+    60,
+    59
+   ],
+   "images": []
+  },
+  {
+   "id": "L15",
+   "start": 74.44,
+   "end": 80.72,
+   "words": "By 2014, 92 public companies worth about 2.1 trillion dollars traced back to Fairchild.",
+   "planned": true,
+   "types": [
+    "Full Cover",
+    "Special B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    68,
+    67,
+    66,
+    65,
+    64
+   ],
+   "images": []
+  },
+  {
+   "id": "L16",
+   "start": 80.72,
+   "end": 88,
+   "words": "Palantir traces back to it too, and the PayPal mafia everyone knows about? Well it was backed by Sequoia, so both of those mafias lead right back to this one.",
+   "planned": true,
+   "types": [
+    "Full Cover",
+    "Special B-roll"
+   ],
+   "typesChanged": false,
+   "notes": "",
+   "beats": [],
+   "broll": [
+    69,
+    70,
+    71,
+    72
+   ],
+   "images": []
+  }
+ ]
+}
