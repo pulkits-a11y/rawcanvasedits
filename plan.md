@@ -213,7 +213,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | Shot | Frames | Source | Video or still | Look | Framing and motion (with curves) |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 234–240 (7 f) | B08 from 0.00 s · Engineers in a Fairchild lab, colour film | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
-| 2 | 241–258 (18 f) | B07 · The eight founders at Fairchild, 1960 | Still | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
+| 2 | 241–258 (18 f) | B07 · The eight founders at Fairchild, 1960 | Still | Split card | Left side (x 0 to 1000) is #1C1A1D, right side #F2F1F4. The whole photo, uncropped, 960 × 637 at 500, 540, so all eight faces show. Scale 100 to 103%, `sine`, whole shot |
 | 3 | 259–272 (14 f) | B52 from 0.00 s · Young man in front of his boss’s desk | Video | Red duotone | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
 | 4 | 273–290 (18 f) | B23 from 0.00 s · Stern boss behind his desk, 1954 drama | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 5 | 291–313 (23 f) | B14 from 0.00 s · Nobel Prize ceremony, 1950 | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
@@ -636,7 +636,7 @@ Transitions sit across the cut. They don’t change any frame range below.
 | 5 | 1541–1557 (17 f) | B52 from 1.72 s · Young man in front of his boss’s desk | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 6 | 1558–1575 (18 f) | B22 from 2.84 s · Shockley on TV, black and white, hand to his ear | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 7 | 1576–1585 (10 f) | B13 from 2.80 s · William Shockley himself on TV, Firing Line | Video | Plain | Crop in 170% on the key detail, then scale 106%, x −18 to +18 px, `sine`, whole shot |
-| 8 | 1586–1609 (24 f) | B07 · The eight founders at Fairchild, 1960 | Still | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
+| 8 | 1586–1609 (24 f) | B07 · The eight founders at Fairchild, 1960 | Still | Split card | Left side (x 0 to 1000) is #1C1A1D, right side #F2F1F4. The whole photo, uncropped, 960 × 637 at 500, 540, so all eight faces show. Scale 100 to 103%, `sine`, whole shot |
 
 **Text**
 
@@ -709,16 +709,16 @@ Transitions sit across the cut. They don’t change any frame range below.
 
 | Shot | Frames | Source | Video or still | Look | Framing and motion (with curves) |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1725–1730 (6 f) | B59 · Moore and Noyce at Intel, 1970 | Still | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
-| 2 | 1731–1737 (7 f) | B61 from 0.00 s · Gordon Moore, older, laughing | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
-| 3 | 1738–1745 (8 f) | B60 from 0.00 s · Robert Noyce giving a lecture | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
+| 1 | 1725–1730 (6 f) | B59 · Moore and Noyce at Intel, 1970 | Still | Plain | Whole photo at full height, 1097 × 1080, centred on #1C1A1D, so both faces show. Scale 100 to 102%, `sine`, whole shot |
+| 2 | 1731–1737 (7 f) | B61 from 0.00 s · Gordon Moore, older, laughing | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 3 | 1738–1745 (8 f) | B60 from 0.00 s · Robert Noyce giving a lecture | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
 | 4 | 1746–1759 (14 f) | B59 · Moore and Noyce at Intel, 1970 | Still | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
-| 5 | 1760–1772 (13 f) | B62 from 0.00 s · Engineers at computers, 1980s | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
-| 6 | 1773–1782 (10 f) | B84 from 0.00 s · Red buttons, close up | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 5 | 1760–1772 (13 f) | B62 from 0.00 s · Engineers at computers, 1980s | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
+| 6 | 1773–1782 (10 f) | B84 from 0.00 s · Red buttons, close up | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 7 | 1783–1800 (18 f) | B11 from 0.92 s · Jerry Sanders, AMD's first president, on stage | Video | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
-| 8 | 1801–1804 (4 f) | B62 from 0.60 s · Engineers at computers, 1980s | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
-| 9 | 1805–1812 (8 f) | B63 from 0.00 s · Don Valentine, Sequoia's founder | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
-| 10 | 1813–1838 (26 f) | B87 from -0.20 s · New office block, blue sky | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
+| 8 | 1801–1804 (4 f) | B62 from 0.60 s · Engineers at computers, 1980s | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 9 | 1805–1812 (8 f) | B63 from 0.00 s · Don Valentine, Sequoia's founder | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 10 | 1813–1838 (26 f) | B87 from -0.20 s · New office block, blue sky | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
 | 11 | 1839–1861 (23 f) | B63 from 0.56 s · Don Valentine, Sequoia's founder | Video | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
 
 **Text**
@@ -754,15 +754,15 @@ Transitions sit across the cut. They don’t change any frame range below.
 
 | Shot | Frames | Source | Video or still | Look | Framing and motion (with curves) |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 1862–1892 (31 f) | B67 from 0.00 s · Nasdaq opening bell, June 2014 | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 1 | 1862–1892 (31 f) | B67 from 0.00 s · Nasdaq opening bell, June 2014 | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 2 | 1893–1899 (7 f) | Graphic, no clip | Graphic | Number card | Red box 520 × 220 at 960, 540 grows to the full frame, `in-out-expo`, 8 f. Number holds still |
-| 3 | 1900–1911 (12 f) | B64 from 1.20 s · Stock exchange trading floor, warm light | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
-| 4 | 1912–1922 (11 f) | B65 from 0.00 s · Stock ticker screen, close up | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
-| 5 | 1923–1934 (12 f) | B86 from 0.00 s · Hands grabbing order slips | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
-| 6 | 1935–1966 (32 f) | B89 from 0.00 s · Green curve shooting up a scope | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
-| 7 | 1967–1981 (15 f) | B66 from 0.00 s · Glowing red digits climbing on a meter | Video | Red duotone | Fill frame. scale 100 to 104%, `sine`, whole shot |
-| 8 | 1982–1994 (13 f) | B40 from 0.88 s · New York Stock Exchange floor from above, very dark | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
-| 9 | 1995–2014 (20 f) | B53 from 1.16 s · The Fairchild name on a glowing oscilloscope | Video | Plain | Crop in 170% on the key detail, then scale 106%, x −18 to +18 px, `sine`, whole shot |
+| 3 | 1900–1911 (12 f) | B64 from 1.20 s · Stock exchange trading floor, warm light | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 4 | 1912–1922 (11 f) | B65 from 0.00 s · Stock ticker screen, close up | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 5 | 1923–1934 (12 f) | B86 from 0.00 s · Hands grabbing order slips | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
+| 6 | 1935–1966 (32 f) | B89 from 0.00 s · Green curve shooting up a scope | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
+| 7 | 1967–1981 (15 f) | B66 from 0.00 s · Glowing red digits climbing on a meter | Video | Red duotone | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 8 | 1982–1994 (13 f) | B40 from 0.88 s · New York Stock Exchange floor from above, very dark | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 9 | 1995–2014 (20 f) | B53 from 1.16 s · The Fairchild name on a glowing oscilloscope | Video | Plain | Crop in 170% on the key detail, then scale 105 to 101%, `sine`, whole shot |
 
 **Text**
 
@@ -801,12 +801,12 @@ Transitions sit across the cut. They don’t change any frame range below.
 | 4 | 2054–2066 (13 f) | B01 · Peter Thiel and Max Levchin with the PayPal logo, photo shown in an interview | Still | Scatter card | Same card and same camera move, still running. New picture on a hard cut |
 | 5 | 2067–2088 (22 f) | B02 from 0.88 s · Young Elon Musk in 1999, CNN | Video | Scatter card | Same card and same camera move, still running. New picture on a hard cut |
 | 6 | 2089–2098 (10 f) | B05 from 1.12 s · 1951 crime hearings: faces at the microphones | Video | Scatter card | Same card and same camera move, still running. New picture on a hard cut |
-| 7 | 2099–2110 (12 f) | B87 from 0.40 s · New office block, blue sky | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 7 | 2099–2110 (12 f) | B87 from 0.40 s · New office block, blue sky | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 8 | 2111–2134 (24 f) | B63 from 1.72 s · Don Valentine, Sequoia's founder | Video | Split card | Picture fills x 0 to 1000, full height; right side #F2F1F4. Picture drifts scale 100 to 104%, `sine`, whole shot |
-| 9 | 2135–2148 (14 f) | B71 from 0.88 s · Packed 1951 crime hearing, wide shot | Video | Red duotone | Fill frame. scale 100 to 104%, `sine`, whole shot |
-| 10 | 2149–2161 (13 f) | B04 from 1.36 s · Frank Costello at the 1951 Senate crime hearings | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
-| 11 | 2162–2175 (14 f) | B72 from 1.12 s · Silicon Valley rooftops, 1960s, for the loop back to the hook | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
-| 12 | 2176–2187 (12 f) | B46 from 1.84 s · Straight-down aerial view, like a survey camera | Video | Plain | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 9 | 2135–2148 (14 f) | B71 from 0.88 s · Packed 1951 crime hearing, wide shot | Video | Red duotone | Fill frame. scale 106%, x +18 to −18 px, `sine`, whole shot |
+| 10 | 2149–2161 (13 f) | B04 from 1.36 s · Frank Costello at the 1951 Senate crime hearings | Video | Plain | Fill frame. scale 100 to 104%, `sine`, whole shot |
+| 11 | 2162–2175 (14 f) | B72 from 1.12 s · Silicon Valley rooftops, 1960s, for the loop back to the hook | Video | Plain | Fill frame. scale 105 to 101%, `sine`, whole shot |
+| 12 | 2176–2187 (12 f) | B46 from 1.84 s · Straight-down aerial view, like a survey camera | Video | Plain | Fill frame. scale 106%, x −18 to +18 px, `sine`, whole shot |
 | 13 | 2188–2199 (12 f) | B02 from 2.00 s · Young Elon Musk in 1999, CNN | Video | Scatter card | Card 560 × 760 at 960, 540 on #1C1A1D. Starts at 140% scale, settles to 100% over the last 7 f, `out-expo`. Freeze B02 on its first frame |
 
 **Text**
@@ -989,7 +989,9 @@ Palantir traces back to it too, and the PayPal mafia everyone knows about? Well 
 | 89 | Video | [Green curve shooting up a scope](https://archive.org/details/0562_Vista_Stock_Shots_Fairchild_Semiconductor_Roll_F-11_13_31_25_00?start=854) | 14:14.50 | 15 |
 | 90 | Video | [Woman looking up, alarmed](https://archive.org/details/gov.archives.arc.657141?start=289) | 4:49 | 7 |
 
-**Get these stills by hand**
+**About the photos**
+
+The user has #7, #9, #50 and #59 and adds them to `BROLL/` as B07, B09, B50 and B59. They aren’t in the repo, because it’s public. The first three are only 600 px wide, so keep them no larger than the shot tables say, and swap in bigger copies if the user sends them.
 
 - **#7:** the eight founders, 1960, by Wayne Miller. It belongs to Magnum Photos and needs a licence. If it isn’t cleared, use #50.
 - **#9 and #50:** Computer History Museum. Check the terms, or ask the museum for a larger file.
